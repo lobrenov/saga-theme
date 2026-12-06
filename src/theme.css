@@ -555,6 +555,11 @@ body.theme-dark.theme-dark {
   background-color: var(--saga-chrome);
 }
 
+.nav-folder-title {
+  --nav-item-weight: 500;
+  --nav-item-weight-hover: 500;
+}
+
 .nav-file-title.is-active,
 .tree-item-self.is-active {
   box-shadow: inset 0 0 0 1px var(--saga-border);
